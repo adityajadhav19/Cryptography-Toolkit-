@@ -1,0 +1,6 @@
+# Python / Django / Virtualenv ignores
+__pycache__/
+*.pyc
+env/
+venv/
+*.log
